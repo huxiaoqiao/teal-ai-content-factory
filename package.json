@@ -1,0 +1,39 @@
+{
+  "name": "teal-ai-content-factory",
+  "version": "1.0.0",
+  "description": "AI Content Factory - Auto-capture hot trends and generate platform-specific content",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:watch": "node --test --watch tests/*.test.js",
+    "lint": "eslint src/"
+  },
+  "keywords": [
+    "ai",
+    "content",
+    "crawler",
+    "openai",
+    "weibo",
+    "zhihu",
+    "xiaohongshu",
+    "bilibili"
+  ],
+  "author": "Teal AI",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.7",
+    "cheerio": "^1.0.0-rc.12",
+    "cron": "^3.1.6",
+    "dotenv": "^16.4.5",
+    "openai": "^4.28.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

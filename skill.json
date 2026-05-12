@@ -1,0 +1,49 @@
+{
+  "name": "teal-ai-content-factory",
+  "version": "1.0.0",
+  "description": "AI Content Factory - Auto-capture hot trends and generate platform-specific content for WeChat Official Account, Xiaohongshu, Bilibili, and Zhihu",
+  "author": "Teal AI",
+  "license": "MIT",
+  "entry": "src/index.js",
+  "type": "module",
+  "skills": [],
+  "commands": [
+    {
+      "name": "capture-hot",
+      "description": "Capture hot trends from all platforms",
+      "usage": "capture-hot [platform]",
+      "examples": ["capture-hot", "capture-hot weibo"]
+    },
+    {
+      "name": "generate-content",
+      "description": "Generate content for specific platforms",
+      "usage": "generate-content <topic> [platform]",
+      "examples": ["generate-content \"AI Technology\"", "generate-content \"AI Technology\" xiaohongshu"]
+    },
+    {
+      "name": "start-scheduler",
+      "description": "Start the cron scheduler for automated content generation",
+      "usage": "start-scheduler"
+    }
+  ],
+  "env": [
+    {
+      "name": "OPENAI_API_KEY",
+      "description": "OpenAI API key for content generation",
+      "required": true
+    },
+    {
+      "name": "OPENAI_BASE_URL",
+      "description": "OpenAI API base URL (for compatible services)",
+      "required": false,
+      "default": "https://api.openai.com/v1"
+    },
+    {
+      "name": "OPENAI_MODEL",
+      "description": "OpenAI model to use",
+      "required": false,
+      "default": "gpt-3.5-turbo"
+    }
+  ],
+  "categories": ["content-generation", "ai", "automation"]
+}
